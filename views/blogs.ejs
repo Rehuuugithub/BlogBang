@@ -1,0 +1,27 @@
+<%- include("partials/header") %>
+<%- include("partials/navbar") %>
+
+    <div id="main" class="jumbotron">
+        <h1>Blogs</h1>
+        <hr>
+
+        <% if(typeof blogs === typeof []){ %>
+
+          <% blogs.forEach((blog,index) =>{ %>
+            <div class="blog">
+              <h2><%= blog.title %></h2>
+              <p><%= blog.content %></p>
+              <a class="btn btn-danger" href="/delete/<%= blog.id %>">
+                <i class="fa-solid fa-trash"></i>
+              </a>
+              <a class="btn btn-dark" href="/edit/<%= blog.id %>">Edit</a>
+            </div>
+        <% }) %>
+
+       <% }else{ %>
+        <h2> No Blogs Found </h2>
+      <% } %>
+        
+    </div>
+    
+<%- include("partials/footer") %>

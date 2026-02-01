@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    font-family: Lobster,  Poppins, Arial, Helvetica, sans-serif;
+    font-size: 3.5rem;
+    text-shadow: -2px 2px 0 gray; 
+    letter-spacing: 2.5px;
+}
+body{
+     min-height: 100vh;
+     background: linear-gradient(120deg, #fff, grey);   
+}
+
+nav .navbar-brand{
+    font-family: Lobster,  Poppins, Arial, Helvetica, sans-serif;
+    text-shadow: -2px 2px 0 gray; 
+     letter-spacing: 2px;
+}
+
+.jumbotron{
+    background: linear-gradient(120deg, #fff, gray);
+    padding: 4rem;
+}
+
+.blog{
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 10px;
+}

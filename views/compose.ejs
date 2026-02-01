@@ -1,0 +1,19 @@
+<%- include("partials/header") %>
+<%- include("partials/navbar") %>
+
+    <div id="main" class="jumbotron">
+        <h1>Write New Blog</h1>
+        <hr>
+        <form action="/compose" method="post">
+            <div class="form-group">
+            <input type="text" name="title" placeholder="Enter Blog Title..." class="form-control">
+            
+            </div>
+            <div class="form-group">
+                <textarea name="content" class="form-control" cols="30" rows="10" placeholder="Enter Blog content...."></textarea>
+            </div>
+            <button class="btn btn-dark">SUBMIT</button>
+        </form>
+    </div>
+    
+<%- include("partials/footer") %>
